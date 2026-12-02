@@ -1,5 +1,6 @@
 # Go gRPC Microservice (go-grpc-micro)
 
+[![Go CI](https://github.com/PW486/go-grpc-micro/actions/workflows/go.yml/badge.svg?branch=master)](https://github.com/PW486/go-grpc-micro/actions/workflows/go.yml)
 [![Go Doc](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](http://godoc.org/github.com/PW486/go-grpc-micro)
 [![GitHub stars](https://img.shields.io/github/stars/PW486/go-grpc-micro.svg?style=flat-square&color=orange)](https://github.com/PW486/go-grpc-micro/stargazers)
 [![GitHub license](https://img.shields.io/github/license/PW486/go-grpc-micro.svg?style=flat-square&color=brown)](https://github.com/PW486/go-grpc-micro/blob/develop/LICENSE)
